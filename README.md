@@ -1,138 +1,84 @@
-<!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:0284c7&height=210&section=header&text=Darell%20Damiri&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Software%20Engineer%20%E2%80%A2%20Hardware%20%C3%97%20Software%20Systems&descAlignY=60&descSize=16" width="100%" alt="Darell Damiri Banner" />
+
+  <!-- ANIMATED TYPING HERO -->
+  <a href="https://dardam-portfolio.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=32&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=65&lines=Hi%2C+I'm+Darell+Damiri+%F0%9F%91%8B;Frontend+%26+Full-Stack+Software+Engineer;Building+Modern+Web+%26+Hardware+Systems" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <sub>Computer Science Undergraduate (GPA 3.88) • Universitas Cakrawala • Production &amp; IT Hardware Support at PT Indonesia Epson Industry</sub>
+  </p>
+
+  <p>
+    <a href="https://dardam-portfolio.vercel.app">
+      <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-dardam--portfolio.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/dardam/">
+      <img src="https://img.shields.io/badge/LINKEDIN-in%2Fdardam-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    </a>
+    <a href="mailto:darelldamiri04@gmail.com">
+      <img src="https://img.shields.io/badge/GMAIL-darelldamiri04%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Gmail" />
+    </a>
+  </p>
+
 </div>
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/LIVE_PORTFOLIO-dardam--portfolio.vercel.app-0284c7?style=for-the-badge&logo=vercel&logoColor=white)](https://dardam-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fdardam-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dardam/)
-[![Gmail](https://img.shields.io/badge/CONTACT-darelldamiri04%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darelldamiri04@gmail.com)
-
-</div>
-
 <br/>
 
-<!-- BENTO GRID: PROFILE & ACADEMIC SNAPSHOT -->
+<!-- MINIMALIST BENTO GRID: SNAPSHOT & CORE STACK -->
 <table>
   <tr>
-    <td width="55%" valign="top">
-      <h3>🧭 Engineering Profile</h3>
-      <p>
-        Computer Science undergraduate and hands-on developer bridging <b>modern full-stack web engineering</b> with <b>industrial hardware & operational systems</b>. Experienced in building production-ready web platforms, relational database architectures, and data pipelines with clean, maintainable code.
-      </p>
+    <td width="52%" valign="top">
+      <h3>⚡ Snapshot</h3>
       <ul>
-        <li>🔭 <b>Current Focus:</b> Full-Stack Web Architecture (Next.js, TypeScript, Golang) & Cloud-Backed Systems</li>
-        <li>🏭 <b>Industry Role:</b> Production & IT Hardware Operations Support at <b>PT Indonesia Epson Industry</b></li>
-        <li>🤝 <b>Availability:</b> Open for Software Engineering & Frontend Development roles</li>
+        <li>🔭 <b>Current Focus:</b> Full-Stack Web Engineering with <b>Next.js</b>, <b>TypeScript</b>, <b>Golang</b> &amp; <b>Supabase</b></li>
+        <li>🏭 <b>Role:</b> Production &amp; IT Hardware Operations Support — <b>PT Indonesia Epson Industry</b></li>
+        <li>🎓 <b>Education:</b> B.Sc. Computer Science — <b>Universitas Cakrawala</b> (Semester 5 • GPA <code>3.88</code>)</li>
+        <li>🌐 <b>Full Case Studies &amp; CV:</b> <a href="https://dardam-portfolio.vercel.app">dardam-portfolio.vercel.app</a></li>
       </ul>
     </td>
-    <td width="45%" valign="top">
-      <h3>🎓 Academic & Credentials</h3>
-      <p>
-        <b>Universitas Cakrawala</b> — Jakarta Selatan<br/>
-        <i>B.Sc. in Computer Science (2024 – 2028)</i>
-      </p>
-      <ul>
-        <li>📊 <b>Cumulative GPA:</b> <code>3.88 / 4.00</code> (Semester 5)</li>
-        <li>🏆 <b>Honors & Activities:</b> Z-Creative National Business Idea Competition, Jambore Adiwiyata Nasional, Insight Biology Competition</li>
-        <li>📍 <b>Base:</b> Cikarang Pusat, Bekasi — Indonesia</li>
-      </ul>
+    <td width="48%" valign="top" align="center">
+      <h3>🛠️ Core Stack</h3>
+      <br/>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,astro,tailwind,flutter&perline=7" alt="Frontend Stack" />
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,go,python,postgres,prisma,supabase&perline=7" alt="Backend Stack" />
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,arduino&perline=6" alt="Tools Stack" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- EXPERIENCE TIMELINE -->
-### 💼 Professional Experience
-
-| Role & Organization | Period | Key Impact & Engineering Scope |
-| :--- | :--- | :--- |
-| **Production & IT Hardware Operations Support**<br/>*PT Indonesia Epson Industry* | `2026 – Present` | Executed precision printer hardware assembly, harness routing, ESD compliance, software calibration adjustments, and laser welding machine tuning while supporting internal operational workflows. |
-| **Frontend Developer Intern**<br/>*Dibimbing.id* | `Nov 2025 – Mar 2026` | Engineered and optimized the Cakrawala University landing page using **Astro**, **React.js**, and **Strapi CMS**, delivering responsive UI components and modular content architecture. |
-| **Assistant Social Media Admin (Freelance)**<br/>*Nabawi TV* | `2023 – Present` | Produced and published **150+ short-form video clips**, managed daily cross-platform content schedules, and operated live broadcast workflows. |
-| **Copywriter Intern**<br/>*Cakrawala University – Dibimbing Group* | `Aug 2025` | Designed structured social media copy strategies for Instagram carousels, campaign visuals, and institutional event communications. |
-| **Production Operator & QC Assembly**<br/>*PT Multi Usage Indonesia* | `2023 – 2024` | Performed quality control inspections and precision assembly operations in a high-throughput manufacturing environment. |
-
-<br/>
-
-<!-- TECH STACK MATRIX -->
-### 🛠️ Core Technology Stack
+<!-- FEATURED HIGHLIGHTS (COMPACT 3-CARD ROW) -->
+### ✨ Selected Highlights
 
 <table>
   <tr>
-    <td width="33%" valign="top" align="center">
-      <h4>🎨 Frontend & Mobile</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,astro,tailwind,flutter&perline=4" alt="Frontend Stack" />
-      </p>
-      <sub>Next.js • React • TypeScript • JavaScript<br/>Astro • Tailwind CSS • Flutter</sub>
+    <td width="33%" valign="top">
+      <h4>🌐 <a href="https://dardam-portfolio.vercel.app">Dardam Portfolio &amp; CMS</a></h4>
+      <p>Full-stack portfolio web app with protected Admin Dashboard, live CRUD, Supabase Storage &amp; Resend email pipeline.</p>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>Supabase</code>
     </td>
-    <td width="33%" valign="top" align="center">
-      <h4>⚙️ Backend & Data</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,go,python,postgres,prisma,supabase&perline=4" alt="Backend Stack" />
-      </p>
-      <sub>Node.js • Express • Golang • Python<br/>PostgreSQL • Prisma • Supabase • BigQuery</sub>
+    <td width="33%" valign="top">
+      <h4>🎬 CinemaPlus Platform</h4>
+      <p>End-to-end movie discovery and cinema ticketing web application backed by relational PostgreSQL &amp; Prisma ORM.</p>
+      <code>React</code> <code>Express</code> <code>PostgreSQL</code>
     </td>
-    <td width="33%" valign="top" align="center">
-      <h4>🧰 DevOps, Design & IoT</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,arduino,linux&perline=4" alt="Tools Stack" />
-      </p>
-      <sub>Git • GitHub • VS Code • Figma<br/>Vercel • Strapi CMS • Arduino UNO</sub>
+    <td width="33%" valign="top">
+      <h4>📦 Cakralog &amp; JakMobil</h4>
+      <p>Graph-algorithm logistics optimizer (DP, MST, Max-Flow) and Jakarta public transit data warehouse on BigQuery.</p>
+      <code>Python</code> <code>BigQuery</code> <code>Algorithms</code>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- FEATURED PROJECTS -->
-### 🚀 Selected Software Engineering Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://dardam-portfolio.vercel.app">Dardam Portfolio & Full-Stack CMS</a></h4>
-      <p>Interactive personal portfolio with a protected Admin Dashboard, in-place CRUD management, Supabase Storage media uploads, Resend Gmail notifications, and print-ready CV view.</p>
-      <code>Next.js 16</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Resend</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎬 CinemaPlus Movie & Ticketing App</h4>
-      <p>Full-stack cinema web platform featuring TMDB movie discovery, relational database modeling, RESTful API endpoints, and user booking workflows.</p>
-      <code>React</code> <code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📦 Cakralog Smart Logistics Engine</h4>
-      <p>Algorithmic distribution optimization system implementing 0/1 Knapsack DP, Greedy Interval Scheduling, Kruskal & Prim MST, Bellman-Ford, and Edmonds-Karp max-flow.</p>
-      <code>Python</code> <code>Graph Algorithms</code> <code>Dynamic Programming</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🚌 JakMobil Transit Data Warehouse</h4>
-      <p>End-to-end Jakarta public transportation ETL pipeline and geospatial analytics dashboard with route clustering and interactive heatmaps.</p>
-      <code>Python</code> <code>Pandas</code> <code>Google BigQuery</code> <code>Folium</code> <code>Seaborn</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>💰 DompetKeluarga Finance Analytics</h4>
-      <p>Household financial and utility bill manager with automated expense categorization, analytical charts, and mobile-first UI prototyping.</p>
-      <code>Python</code> <code>Streamlit</code> <code>Figma</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🤖 Autonomous Fire-Fighting Robot</h4>
-      <p>Microcontroller-based robotics prototype integrating multi-angle flame sensors, ultrasonic obstacle avoidance, servo actuation, and automated water pump control.</p>
-      <code>Arduino UNO</code> <code>C++</code> <code>Embedded Systems</code>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- FOOTER BANNER -->
+<!-- ANIMATED CONTRIBUTION WAVE & STREAK -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0369a1,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=darelllien&bg_color=0D1117&color=38BDF8&line=0284C7&point=F8FAFC&area=true&hide_border=true&radius=12" width="100%" alt="Contribution Graph" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=darelllien&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
 </div>
