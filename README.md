@@ -32,8 +32,8 @@
       <h3>⚡ Snapshot</h3>
       <ul>
         <li>🔭 <b>Current Focus:</b> Full-Stack Web Engineering with <b>Next.js</b>, <b>TypeScript</b>, <b>Golang</b> &amp; <b>Supabase</b></li>
-        <li>🏭 <b>Role:</b> Production &amp; IT Hardware Operations Support — <b>PT Indonesia Epson Industry</b></li>
-        <li>🎓 <b>Education:</b> B.Sc. Computer Science — <b>Universitas Cakrawala</b> (Semester 5 • GPA <code>3.88</code>)</li>
+        <li>🏭 <b>Role:</b> Production &amp; IT Hardware Operations Support - <b>PT Indonesia Epson Industry</b></li>
+        <li>🎓 <b>Education:</b> B.Sc. Computer Science - <b>Universitas Cakrawala</b> (Semester 5 • GPA <code>3.88</code>)</li>
         <li>🌐 <b>Full Case Studies &amp; CV:</b> <a href="https://dardam-portfolio.vercel.app">dardam-portfolio.vercel.app</a></li>
       </ul>
     </td>
