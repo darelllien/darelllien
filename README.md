@@ -51,25 +51,32 @@
 
 <br/>
 
-<!-- FEATURED HIGHLIGHTS (COMPACT 3-CARD ROW) -->
+<!-- SELECTED HIGHLIGHTS (2x2 GRID MATCHING PORTFOLIO) -->
 ### ✨ Selected Highlights
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>🌐 <a href="https://dardam-portfolio.vercel.app">Dardam Portfolio &amp; CMS</a></h4>
-      <p>Full-stack portfolio web app with protected Admin Dashboard, live CRUD, Supabase Storage &amp; Resend email pipeline.</p>
-      <code>Next.js 16</code> <code>TypeScript</code> <code>Supabase</code>
+    <td width="50%" valign="top">
+      <h4>📱 Movix Mobile Application</h4>
+      <p>Comprehensive cinema ticket booking mobile app integrating real-time movie data, trailers, and seamless user authentication.</p>
+      <code>Flutter</code> <code>Dart</code> <code>Firebase Auth</code> <code>TMDB API</code> <code>REST API</code>
     </td>
-    <td width="33%" valign="top">
-      <h4>🎬 CinemaPlus Platform</h4>
-      <p>End-to-end movie discovery and cinema ticketing web application backed by relational PostgreSQL &amp; Prisma ORM.</p>
-      <code>React</code> <code>Express</code> <code>PostgreSQL</code>
+    <td width="50%" valign="top">
+      <h4>🎬 CinemaPlus Web Platform</h4>
+      <p>End-to-end web architecture for cinema management and online ticket booking built with a modern full-stack workflow.</p>
+      <code>React.js</code> <code>Express.js</code> <code>SQL</code> <code>TypeScript</code> <code>Tailwind CSS</code>
     </td>
-    <td width="33%" valign="top">
-      <h4>📦 Cakralog &amp; JakMobil</h4>
-      <p>Graph-algorithm logistics optimizer (DP, MST, Max-Flow) and Jakarta public transit data warehouse on BigQuery.</p>
-      <code>Python</code> <code>BigQuery</code> <code>Algorithms</code>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🥗 EatConnect Web Platform</h4>
+      <p>Interactive frontend web application supporting UN Sustainable Development Goals (Zero Hunger &amp; Good Health) as a community nutrition hub.</p>
+      <code>React.js</code> <code>TypeScript</code> <code>Tailwind CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧩 UrbanSole.ID &amp; OnLaundry System</h4>
+      <p>Core software engineering deliverables spanning client-side e-commerce development, relational database design, and UI/UX prototyping.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SQL Server (SSMS)</code> <code>Figma</code>
     </td>
   </tr>
 </table>
